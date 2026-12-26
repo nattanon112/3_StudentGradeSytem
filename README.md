@@ -60,5 +60,4 @@ Python ใช้ def, list, dict และ raise ValueError
          ↓
       หาคะแนนเฉลี่ยสูงสุดและต่ำสุด
 =======
-# 3_StudentGradeSytem
->>>>>>> 1295c3d300fdb3e09d3e5810292b9944374f4508
+
