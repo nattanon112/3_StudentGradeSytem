@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Grade System</title>
+    <link rel="stylesheet" href="web/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Student Grade System</h1>
+      <p>เพิ่มนักเรียนและคะแนน โดยคั่นคะแนนแต่ละค่าด้วยเครื่องหมายจุลภาค</p>
+      <form id="form">
+        <label for="name">ชื่อนักเรียน</label>
+        <input id="name" required autocomplete="off" />
+        <label for="scores">คะแนน 0–100</label>
+        <input
+          id="scores"
+          required
+          placeholder="80, 90, 85"
+          autocomplete="off"
+        />
+        <button type="submit">เพิ่มนักเรียน</button>
+      </form>
+      <p id="error" role="status"></p>
+      <h2>ผลคะแนน</h2>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>ชื่อ</th>
+              <th>คะแนน</th>
+              <th>รวม</th>
+              <th>เฉลี่ย</th>
+              <th>เกรด</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <h2>สรุป</h2>
+      <p id="high">สูงสุด: —</p>
+      <p id="low">ต่ำสุด: —</p>
+    </main>
+    <script defer src="web/js/grade-logic.js"></script>
+    <script defer src="web/js/app.js"></script>
+  </body>
+</html>
