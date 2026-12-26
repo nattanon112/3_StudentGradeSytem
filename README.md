@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Student Grade System
 
 ## โครงสร้าง
